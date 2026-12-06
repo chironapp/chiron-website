@@ -21,7 +21,13 @@ Chiron accepts **.fit** files up to **5MB**. Most watches and platforms, such as
 3. Tap **Choose file** and select your .fit file.
 4. Wait while Chiron reads the file. The first upload can take up to 30 seconds.
 
-> **[SCREENSHOT: Upload activity file screen before a file is chosen, showing the 5MB note and Choose file button — iOS]**
+<figure class="wide">
+  <img
+    src="/images/screenshots/chiron-web-upload-activity-file.webp"
+    alt="The Upload activity file screen in the Chiron web app, with the 5MB note, a link to contact support and a Choose file button"
+  />
+  <figcaption>The Upload activity file screen before a file is chosen</figcaption>
+</figure>
 
 ## Check the details
 
@@ -39,8 +45,6 @@ If Chiron couldn't read a timezone from the file, you'll see a note asking you t
 
 Picked the wrong file? Tap **Choose a different file**.
 
-> **[SCREENSHOT: Upload activity file screen after a file is read, showing the From your file summary, Title, Description, Start date and Start time — iOS]**
-
 ## Save the activity
 
 Tap **Save activity**. Chiron shows **Activity imported** and opens the new workout.
@@ -57,8 +61,6 @@ If the workout isn't ready to open straight away, you're returned to the schedul
 ## Upload several files on desktop web
 
 On desktop web, tick **Upload another when done** before you save. The screen resets after each save so you can upload the next file, and the box stays ticked.
-
-> **[SCREENSHOT: Upload activity file screen on desktop web showing Cancel, Upload another when done and Save activity in the header]**
 
 ## If something goes wrong
 

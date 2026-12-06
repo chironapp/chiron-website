@@ -45,6 +45,14 @@ If Chiron couldn't read a timezone from the file, you'll see a note asking you t
 
 Picked the wrong file? Tap **Choose a different file**.
 
+## If the activity is already in your schedule
+
+If you choose a file for an activity that's already in your schedule, Chiron tells you **This activity is already in your schedule** and doesn't show the details form, so it can't be added twice. This applies whether you uploaded the file before or the activity already synced from another source, such as Strava.
+
+Instead, Chiron shows the existing workout's card below the message. Tap the card to open that workout. To upload something else, tap **Choose a different file**.
+
+> **[SCREENSHOT: Upload activity file screen after choosing a duplicate file — the "already in your schedule" message, the existing workout card and Choose a different file — iOS]**
+
 ## Save the activity
 
 Tap **Save activity**. Chiron shows **Activity imported** and opens the new workout.
@@ -67,7 +75,7 @@ On desktop web, tick **Upload another when done** before you save. The screen re
 - **"That is not a .fit file"** — only FIT files are supported. Export the activity as a FIT file and try again.
 - **"The file could not be read"** — the file may be damaged or incomplete. Try exporting it again, or choose another file.
 - **"We couldn't reach the service that reads activity files"** — this is a connection problem, not a problem with your file. Try again in a moment.
-- **"This activity is already in your schedule"** — you've already uploaded this file, so it won't be added twice.
+- **"This activity is already in your schedule"** — the activity is already there, so it won't be added twice. Tap the workout card to open it. See [If the activity is already in your schedule](#if-the-activity-is-already-in-your-schedule).
 
 Still stuck? [Contact support](/support-center/contact/).
 

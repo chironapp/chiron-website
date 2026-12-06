@@ -49,6 +49,19 @@ Tap the **"Add exercise – type or search…"** field at the top of the screen.
 
 Once added, tap **Add sets** on the exercise card to configure sets, reps, and load.
 
+### Starting from your last session
+
+When you add an exercise from the Exercise Library to a workout on your Schedule, Chiron prefills the sets editor from the last time you did that exercise. The first time you tap **Add sets**, you'll see the same number of sets, set types, reps and load (or duration) you performed last time, so you can repeat or adjust the prescription without copying the **Last** column by hand.
+
+- If you've never done the exercise, or there's no usable history, the editor opens with the usual defaults.
+- Completion isn't carried over — the prefilled sets start unticked, and your exercise notes are kept as they are.
+- Once you've changed the sets, reopening the editor shows your current values, not your history.
+- Workouts in the Workout Library always start with the usual defaults, so templates stay generic.
+
+Nothing is saved until you tap **Save Exercises**.
+
+> **[SCREENSHOT: Sets editor opened for a newly added Exercise Library exercise on a scheduled workout, showing values prefilled from the last session alongside the Last column — iOS]**
+
 <figure>
   <img
     src="/images/support-center/strength-and-conditioning/chiron-strength-edit-structured-per-set-exercises.png"

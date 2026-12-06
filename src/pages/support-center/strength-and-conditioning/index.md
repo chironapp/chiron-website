@@ -94,3 +94,16 @@ If you want to build a one-off session without starting from the Library:
 3. Add exercises using the same **Edit Exercises** flow above.
 
 To reuse this workout in future, tap the three-dot menu on the workout → **Save to Library**.
+
+## Editing sets and reps from a scheduled workout
+
+You don't need to start the workout to change an exercise's sets and reps. On a strength workout on your Schedule:
+
+1. Open the workout.
+2. Tap the sets and reps chips (or the set details) on the exercise you want to change.
+3. Chiron opens that exercise's sets editor on the **Edit Exercises** screen. Adjust sets, reps and load.
+4. Tap **Save Exercises** to save the change to the workout.
+
+This works on workouts you can edit. If you're viewing a workout you don't have permission to edit, the chips and set rows are display only.
+
+> **[SCREENSHOT: Scheduled strength workout detail with the sets/reps chips on an exercise card highlighted, then the sets editor it opens — iOS]**
